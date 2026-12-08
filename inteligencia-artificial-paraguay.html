@@ -28,7 +28,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="article:published_time" content="2026-05-01">
-    <meta property="article:modified_time" content="2026-11-11">
+    <meta property="article:modified_time" content="2026-12-08">
     <meta property="article:author" content="AnimusLabs Paraguay">
     <meta property="article:section" content="Inteligencia artificial · Derecho paraguayo">
 
@@ -117,7 +117,7 @@
             "url": "https://animuslex.app/og-image.png"
           },
           "datePublished": "2026-05-01",
-          "dateModified": "2026-11-11",
+          "dateModified": "2026-12-08",
           "publisher": {
             "@id": "https://animuslex.app/#organization"
           }
@@ -129,7 +129,7 @@
           "description": "IA para abogados y empresas en Paraguay: Ley 7593/2025, Resolución 12.677 y AnimusLex, legaltech con IA en producción y más de 7.700 expedientes.",
           "image": "https://animuslex.app/og-image.png",
           "datePublished": "2026-05-01",
-          "dateModified": "2026-11-11",
+          "dateModified": "2026-12-08",
           "inLanguage": "es-PY",
           "mainEntityOfPage": {
             "@id": "https://animuslex.app/inteligencia-artificial-paraguay.html#webpage"
@@ -277,6 +277,30 @@
             },
             {
               "@type": "Question",
+              "name": "¿Se puede usar IA para resumir una ley paraguaya?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí, como ayuda de lectura: sirve para entender cómo está ordenada una ley larga, ubicar los artículos que tocan tu consulta y pasar a lenguaje llano una redacción difícil. Conviene darle a la herramienta el texto oficial, tomado de la Biblioteca y Archivo Central del Congreso (bacn.gov.py), y pedirle que indique el artículo de cada afirmación. El resumen no dice si la ley sigue vigente ni reemplaza la lectura de los artículos que vas a citar."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo sé si la ley que me resumió la IA está vigente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Eso no lo contesta la IA: se coteja en la fuente oficial. Abrí la ley en la Biblioteca y Archivo Central del Congreso (bacn.gov.py), mirá la fecha de promulgación y, si la ficha la trae, la lista de leyes que la modifican. Esa lista no es cerrada: buscá además por el número de la ley en el buscador de la BACN y en la Gaceta Oficial. Y leé las disposiciones finales de la propia ley, porque puede estar promulgada y todavía no regir, como la Ley 7593/2025 (artículo 57)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué errores puede cometer una IA al resumir una ley?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Conviene vigilar cuatro: que resuma una versión anterior a una reforma; que presente como vigente una ley derogada, en todo o en parte; que deje afuera una excepción, un plazo o una disposición final; y que mezcle reglas de leyes de otros países. También puede citar un artículo que no existe: es lo que la Corte Suprema define como alucinación (Resolución 12.677, artículo 5, inciso r). Leyendo solo el resumen pueden pasar inadvertidos; se ven al cotejarlo con el texto oficial."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "¿AnimusLex reemplaza al abogado?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -411,7 +435,7 @@
             <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-cream-muted">
                 <span>Por <strong class="text-gold">AnimusLabs Paraguay</strong></span>
                 <span aria-hidden="true">·</span>
-                <span>Última revisión: <time datetime="2026-11-10">10 de noviembre de 2026</time></span>
+                <span>Última revisión: <time datetime="2026-12-08">8 de diciembre de 2026</time></span>
                 <span aria-hidden="true">·</span>
                 <span>Lectura: 22 min</span>
             </div>
@@ -449,6 +473,7 @@
                 <li><a href="#animuslex">AnimusLex: IA hecha desde el derecho paraguayo</a></li>
                 <li><a href="#app">La app para abogados</a></li>
                 <li><a href="#abogados">IA para abogados: qué resuelve y qué no</a></li>
+                <li><a href="#resumir-leyes">IA para leer y resumir leyes paraguayas</a></li>
                 <li><a href="#contexto">La IA en Paraguay, en cinco puntos</a></li>
                 <li><a href="#que-es">Qué es la inteligencia artificial</a></li>
                 <li><a href="#marco-legal">Marco legal paraguayo</a></li>
@@ -544,6 +569,56 @@
             </ol>
 
             <p><strong>Dónde entra AnimusLex.</strong> Para estudios y organizaciones con cartera, el <a href="#animuslex">sistema a medida</a> trabaja con esa misma regla: la IA propone y el abogado decide y firma. La <a href="#app">app</a> es otra cosa: no usa IA y no calcula plazos ni avisa de vencimientos; trae tus expedientes completos, con el documento de cada actuación, al teléfono.</p>
+        </section>
+
+        <!-- IA para leer y resumir leyes -->
+        <section id="resumir-leyes">
+            <h2 class="gradient-text-gold">IA para leer y resumir leyes paraguayas: cómo usarla sin equivocarte</h2>
+
+            <p>Resumir un texto largo es una de las tareas habituales de un modelo de lenguaje: la Corte Suprema la nombra al definirlo, junto con traducir, corregir texto y responder preguntas (Resolución 12.677, art. 5, inc. k). Con una ley, el riesgo no está en cómo resume, sino en <strong>qué texto está resumiendo</strong>. Si le pedís «resumime la ley tal» sin darle el texto, la herramienta puede contestar con lo que tiene aprendido, y el resumen prolijo de un texto equivocado se lee igual de bien que el de uno correcto.</p>
+
+            <div class="grid md:grid-cols-2 gap-5">
+                <div class="card-premium rounded-2xl p-6">
+                    <h3 style="margin-top:0">Para qué sirve</h3>
+                    <ul style="margin-bottom:0">
+                        <li>Entender de qué trata una ley larga antes de leerla: cómo está ordenada, qué define y a quién obliga.</li>
+                        <li>Ubicar los artículos que tocan tu consulta, para ir directo a leerlos.</li>
+                        <li>Pasar a lenguaje llano un artículo de redacción difícil, con el texto oficial al lado.</li>
+                        <li>Comparar dos textos que vos le das: el artículo original y el de la ley que lo modifica.</li>
+                    </ul>
+                </div>
+                <div class="card-premium rounded-2xl p-6">
+                    <h3 style="margin-top:0">Para qué no</h3>
+                    <ul style="margin-bottom:0">
+                        <li>Para saber si la ley está vigente, o si fue modificada o derogada: eso se coteja en la fuente oficial.</li>
+                        <li>Para citar de memoria: el número de artículo, el inciso y la redacción se copian del texto oficial.</li>
+                        <li>Para plazos, montos y sanciones: se leen en el artículo, no en el resumen.</li>
+                        <li>Para reemplazar la lectura de los artículos que deciden tu caso.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Cuatro errores de un resumen hecho con IA</h3>
+            <ol>
+                <li><strong>Una versión vieja.</strong> Resume el texto original de una ley que después fue modificada, o directamente no conoce una ley reciente.</li>
+                <li><strong>Una ley derogada, en todo o en parte.</strong> Puede presentarla como vigente si el texto del que parte es anterior a la derogación o no la menciona.</li>
+                <li><strong>Una omisión.</strong> Resumir es dejar cosas afuera, y lo que queda afuera puede ser la excepción, el plazo o la disposición final que te importaba. Un ejemplo de esta misma página: la Ley 7593/2025 está promulgada, pero entra en vigor a los veinticuatro meses de su publicación oficial (art. 57). Un resumen que saltea ese artículo la da por vigente.</li>
+                <li><strong>Una mezcla de países.</strong> Una herramienta de uso general puede completar lo que no sabe con reglas de leyes de otros países, que suenan parecido y acá no rigen. Y puede citar un artículo que no existe: es lo que la Corte Suprema define como alucinación (Resolución 12.677, art. 5, inc. r).</li>
+            </ol>
+            <p>Leyendo solo el resumen, cualquiera de los cuatro puede pasar inadvertido. Se ven al cotejarlo con el texto oficial.</p>
+
+            <h3>Cómo cotejar el texto vigente, paso a paso</h3>
+            <ol>
+                <li><strong>Buscá la norma en su fuente oficial.</strong> Las leyes, en la <a href="https://www.bacn.gov.py/leyes-paraguayas" target="_blank" rel="noopener">Biblioteca y Archivo Central del Congreso</a> (bacn.gov.py). La publicación de leyes y decretos, en la <a href="https://www.gacetaoficial.gov.py/" target="_blank" rel="noopener">Gaceta Oficial</a>. Las acordadas de la Corte Suprema, en el <a href="https://www.pj.gov.py/acordadas-digitales/" target="_blank" rel="noopener">sitio del Poder Judicial</a> (pj.gov.py).</li>
+                <li><strong>Dale ese texto a la herramienta.</strong> Pedile que resuma solo lo que le pasaste y que indique el artículo de cada afirmación. Así cada frase del resumen se puede cotejar contra su artículo.</li>
+                <li><strong>Mirá las fechas y la lista de modificaciones.</strong> La ficha de la ley en la BACN trae la fecha de promulgación y, en leyes como el <a href="https://www.bacn.gov.py/leyes-paraguayas/3497/ley-n-1160-1997-c-digo-penal" target="_blank" rel="noopener">Código Penal</a>, una lista «Modificada por» y «Ampliada por» con las leyes posteriores.</li>
+                <li><strong>No tomes esa lista como cerrada: buscá además por el número de la ley.</strong> Una reforma está escrita en la ley que modifica, y puede no figurar en la ficha de la ley modificada. Un caso: la Ley 7593/2025 deroga algunos incisos y un artículo de la Ley 6534/2020 (art. 59), y la propia 7593 entra en vigor a los veinticuatro meses de su publicación oficial (art. 57); eso se lee en la 7593, y al 8 de diciembre de 2026 la ficha de la 6534 no lo menciona. Buscá el número de la ley en el buscador de la BACN y en el de la Gaceta Oficial: las leyes que modifican a otra suelen nombrarla en el título, pero no siempre, como muestra este caso.</li>
+                <li><strong>Leé enteros los artículos que vas a usar, y las disposiciones finales.</strong> Ahí están la entrada en vigor, las transitorias y las derogaciones. Lo que cites sale del texto oficial, no del resumen.</li>
+            </ol>
+
+            <div class="callout">
+                <p><strong>La ley es pública; el caso de tu cliente, no.</strong> El texto de una ley lo podés cargar en cualquier herramienta. Lo que no va a una herramienta pública de IA son los datos del caso: nombres, cédulas, números de expediente, montos. Si querés preguntar cómo se aplica la norma, planteá la consulta en abstracto. El porqué, en <a href="/blog/confidencialidad-datos-cliente-ia-chatbots-paraguay/">IA y confidencialidad de los datos del cliente</a>; y la diferencia entre un chatbot generalista y un sistema que trabaja sobre expedientes, en <a href="/blog/ia-juridica-chatbot-vs-sistema-real/">IA jurídica: que no te vendan humo</a>.</p>
+            </div>
         </section>
 
         <!-- Contexto -->
@@ -888,6 +963,33 @@
             <details class="card-premium rounded-xl overflow-hidden">
                 <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
                     <span class="text-gold arrow" aria-hidden="true">▼</span>
+                    <h3 class="text-base" style="font-family:'Inter',sans-serif">¿Se puede usar IA para resumir una ley paraguaya?</h3>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    <p>Sí, como ayuda de lectura: sirve para entender cómo está ordenada una ley larga, ubicar los artículos que tocan tu consulta y pasar a lenguaje llano una redacción difícil. Conviene darle a la herramienta el texto oficial, tomado de la Biblioteca y Archivo Central del Congreso (bacn.gov.py), y pedirle que indique el artículo de cada afirmación. El resumen no dice si la ley sigue vigente ni reemplaza la lectura de los artículos que vas a citar.</p>
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow" aria-hidden="true">▼</span>
+                    <h3 class="text-base" style="font-family:'Inter',sans-serif">¿Cómo sé si la ley que me resumió la IA está vigente?</h3>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    <p>Eso no lo contesta la IA: se coteja en la fuente oficial. Abrí la ley en la Biblioteca y Archivo Central del Congreso (bacn.gov.py), mirá la fecha de promulgación y, si la ficha la trae, la lista de leyes que la modifican. Esa lista no es cerrada: buscá además por el número de la ley en el buscador de la BACN y en la Gaceta Oficial. Y leé las disposiciones finales de la propia ley, porque puede estar promulgada y todavía no regir, como la Ley 7593/2025 (artículo 57).</p>
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow" aria-hidden="true">▼</span>
+                    <h3 class="text-base" style="font-family:'Inter',sans-serif">¿Qué errores puede cometer una IA al resumir una ley?</h3>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    <p>Conviene vigilar cuatro: que resuma una versión anterior a una reforma; que presente como vigente una ley derogada, en todo o en parte; que deje afuera una excepción, un plazo o una disposición final; y que mezcle reglas de leyes de otros países. También puede citar un artículo que no existe: es lo que la Corte Suprema define como alucinación (Resolución 12.677, artículo 5, inciso r). Leyendo solo el resumen pueden pasar inadvertidos; se ven al cotejarlo con el texto oficial.</p>
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow" aria-hidden="true">▼</span>
                     <h3 class="text-base" style="font-family:'Inter',sans-serif">¿AnimusLex reemplaza al abogado?</h3>
                 </summary>
                 <div class="px-5 pb-5 text-cream-muted leading-relaxed">
@@ -943,7 +1045,7 @@
     <!-- Fuentes -->
     <section id="fuentes" class="max-w-4xl mx-auto px-4 sm:px-6 pb-14">
         <h2 class="text-3xl serif font-bold gradient-text-gold mb-6">Fuentes</h2>
-        <p class="text-cream-muted text-sm mb-4">Textos oficiales consultados el 28 de septiembre de 2026; la Ley N° 7593/2025, releída el 10 de noviembre de 2026. La cifra de expedientes de AnimusLex es la publicada en nuestra <a class="text-gold underline" href="/">página de inicio</a>.</p>
+        <p class="text-cream-muted text-sm mb-4">Textos oficiales consultados el 28 de septiembre de 2026; la Ley N° 7593/2025, releída el 10 de noviembre de 2026; las fichas de la BACN de las leyes 6534/2020 y 1160/97, la Gaceta Oficial y las acordadas del Poder Judicial, consultadas el 8 de diciembre de 2026. La cifra de expedientes de AnimusLex es la publicada en nuestra <a class="text-gold underline" href="/">página de inicio</a>.</p>
         <ol class="sources list-decimal pl-6 space-y-2 text-cream-soft">
             <li>Corte Suprema de Justicia. <a class="text-gold underline" href="https://www.pj.gov.py/descargas/ID1-133_resolucion_nro_12677_politica_operacional_que_establece_directrices_para_el_uso_de_sistemas_de_inteligencia_artificial_version_1.pdf" target="_blank" rel="noopener">Resolución N° 12.677, del 4 de marzo de 2026, y su anexo</a> (pj.gov.py).</li>
             <li>Ley N° 7593/2025, <a class="text-gold underline" href="https://www.bacn.gov.py/leyes-paraguayas/12924/ley-n-7593-2025-de-proteccion-de-datos-personales-en-la-republica-del-paraguay" target="_blank" rel="noopener">De protección de datos personales en la República del Paraguay</a> (BACN).</li>
