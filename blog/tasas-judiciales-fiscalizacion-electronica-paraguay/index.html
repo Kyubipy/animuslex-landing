@@ -29,7 +29,7 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="article:published_time" content="2026-10-17">
-    <meta property="article:modified_time" content="2026-11-18">
+    <meta property="article:modified_time" content="2026-12-15">
     <meta property="article:author" content="AnimusLabs Paraguay">
     <meta property="article:section" content="Guía práctica · Expediente electrónico">
 
@@ -65,7 +65,7 @@
           "description": "Qué ley rige las tasas judiciales en Paraguay (Ley 284/71 y sus modificatorias, entre ellas las Leyes 669/95 y 2844/05), qué derogó la Ley 7424/2025 del Registro Unificado Nacional, qué pasa si la tasa no se paga, qué juicios están exentos y el paso a paso de la liquidación, la fiscalización electrónica y el sorteo de la causa en el portal del Poder Judicial, según la Acordada 1335/2019 y el instructivo vigente.",
           "image": "https://animuslex.app/img-app/hero-tasas-judiciales-fiscalizacion-electronica-paraguay.webp",
           "datePublished": "2026-10-17",
-          "dateModified": "2026-11-18",
+          "dateModified": "2026-12-15",
           "inLanguage": "es-PY",
           "mainEntityOfPage": "https://animuslex.app/blog/tasas-judiciales-fiscalizacion-electronica-paraguay/",
           "author": {
@@ -140,6 +140,30 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Son los tres estados que el instructivo de la DGTIC nombra en la columna «Estado» del buscador de «Fiscalización electrónica» del Portal de Gestión de las Partes. Según el recorrido que describe ese instructivo: al hacer clic en «Finalizar», la causa se remite a la oficina de fiscalización para su verificación; si la oficina observa, hay que iniciar de nuevo el procedimiento subsanando lo observado y remitir otra vez todos los documentos; si fiscaliza, el sistema habilita el sorteo de la causa y «Ver escrito firmado» muestra el documento fiscalizado. Para otras leyendas que muestre el sistema, la consulta va a Ingresos Judiciales (línea gratuita 0800 11 8272)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué significa «Fiscalizado, pendiente de listado» o «Liquidado, pendiente de fiscalización»?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Las buscamos en los instructivos de fiscalización electrónica de la DGTIC, en la ayuda del Portal de Ingresos Judiciales y en la Guía de Liquidación de Tasas del Poder Judicial, y en esos documentos no encontramos una definición de ninguna de las dos; preferimos no explicarlas por deducción. El instructivo de la DGTIC nombra tres estados para la fiscalización de un juicio: pendiente, observada y finalizada. Si el sistema te muestra otra leyenda, consultá a Ingresos Judiciales: línea gratuita 0800 11 8272 o oac@pj.gov.py."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es el número de liquidación y dónde lo encuentro?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es el identificador de cada liquidación de tasas judiciales. Según la ayuda del Portal de Ingresos Judiciales (escrita para la versión anterior del sistema), figura en el PDF de la liquidación y se compone de un número y una letra. Es el dato que se carga en «Registrar liquidación» al pedir la fiscalización electrónica de un juicio y el primer campo de los formularios de fiscalización registral. También lo pide el informe de antecedentes judiciales en línea: el artículo 2 de la Acordada 1092/2016 dispone que, para procesar el informe, hay que introducir el número de la liquidación, y la página del Poder Judicial sobre antecedentes indica que para ese trámite son 8 números y una letra al final, y que debe ser el del comprobante de pago."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué es la fiscalización electrónica registral?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Es la fiscalización de tasas de los documentos que van a inscribirse en un registro, y es un trámite distinto de la fiscalización de un juicio. Según el Poder Judicial, en el marco de la Ley 7424/2025 se inició la Gestión de Fiscalización Electrónica de documentos previa a su presentación en la Mesa de Entrada del Registro Inmobiliario, que después se aplicó al Registro No Inmobiliario y, desde el 2 de enero de 2026, al Registro de Marcas y Señales y al Registro del Automotor en la capital. Se pide en la Plataforma de Gestión de Fiscalización Registral con un formulario de declaración jurada: el FFER1-DN para documentos notariales y el FFER2-DJ para documentos judiciales. La fiscalización de un juicio, en cambio, se pide en el Portal de Gestión de las Partes."
               }
             },
             {
@@ -253,7 +277,7 @@
                 <span>·</span>
                 <time datetime="2026-10-17">17 de octubre de 2026</time>
                 <span>·</span>
-                <span>Actualizado: <time datetime="2026-11-18">18 de noviembre de 2026</time></span>
+                <span>Actualizado: <time datetime="2026-12-15">15 de diciembre de 2026</time></span>
                 <span>·</span>
                 <span>Lectura: 10 min</span>
             </div>
@@ -378,7 +402,18 @@
 
         <p>El pago se hace en las entidades bancarias habilitadas. Antes de pagar, mirá la <a href="https://www.pj.gov.py/contenido/3340-gestion-de-fiscalizacion-electronica-liquidacion-de-catastro-rubrica-de-libros/3375" target="_blank" rel="noopener" class="text-gold underline">lista de bancos adheridos</a> que publica el Poder Judicial y guardá el comprobante, porque va dentro del PDF de la fiscalización.</p>
 
-        <h2 class="text-3xl serif font-bold gradient-text-gold mt-12 mb-6">Pendiente, observada, finalizada: cómo leer el estado</h2>
+        <h2 id="numero-de-liquidacion" class="text-3xl serif font-bold gradient-text-gold mt-12 mb-6">Qué es el número de liquidación y dónde figura</h2>
+
+        <p>Es el identificador de cada liquidación. Según la <a href="https://ingresosjudiciales.csj.gov.py/ayuda/introduccionliquidacion.html" target="_blank" rel="noopener" class="text-gold underline">ayuda oficial del portal</a> (versión anterior del sistema), al imprimir la liquidación se crea un PDF <em>"en el cual consta el número de la Liquidación generada conformado por un número y una letra"</em>. Guardalo, porque es el dato que te van a pedir después:</p>
+
+        <ul>
+            <li><strong>Para fiscalizar un juicio.</strong> Es lo que se carga en «Registrar liquidación» (paso 2 de arriba), y el instructivo lo lista entre los datos del documento fiscalizado.</li>
+            <li><strong>Para un pago complementario o una consulta.</strong> Según la misma ayuda (versión anterior), «Anexos Juicios» pide el número de la liquidación que se quiere complementar, y la consulta permite buscar por número de liquidación.</li>
+            <li><strong>Para la fiscalización registral.</strong> Es el primer dato de los formularios de declaración jurada: <em>"Número de Liquidación a ser Fiscalizada"</em> (más abajo, en <a href="#fiscalizacion-registral" class="text-gold underline">fiscalización electrónica registral</a>).</li>
+            <li><strong>Para el informe de antecedentes judiciales en línea.</strong> La <a href="https://www.pj.gov.py/descargas/ID1-3_acordada_1092.pdf" target="_blank" rel="noopener" class="text-gold underline">Acordada 1092/2016</a> (art. 2) dispone que, para procesar el informe, el interesado <em>"deberá igualmente introducir el número de la liquidación correspondiente al concepto a utilizar"</em>. La <a href="https://www.csj.gov.py/informesjudiciales" target="_blank" rel="noopener" class="text-gold underline">Plataforma de Informes Judiciales Electrónicos</a> lo pide en su paso 2, junto con el tipo de informe. La <a href="https://www.pj.gov.py/contenido/457-certificado-de-antecedentes-penalesjudiciales-y-crediticios/457" target="_blank" rel="noopener" class="text-gold underline">página del Poder Judicial sobre antecedentes</a> agrega tres precisiones para ese trámite: el número a ingresar tiene 8 números y una letra al final; tiene que ser el del comprobante de pago; y para este trámite no hace falta liquidar antes, se abona directamente, salvo que el solicitante sea extranjero, que su número de cédula incluya una letra o que tenga una exoneración de pago.</li>
+        </ul>
+
+        <h2 id="estados" class="text-3xl serif font-bold gradient-text-gold mt-12 mb-6">Pendiente, observada, finalizada: cómo leer el estado</h2>
 
         <p>Lo primero es no mezclar dos trámites: <strong>liquidar y pagar es el paso 1; fiscalizar es el paso 2</strong>, y lo hace una oficina. Una liquidación pagada todavía no está fiscalizada. El instructivo de la DGTIC nombra tres estados en la columna «Estado» del buscador de «Fiscalización electrónica» y no trae una definición de cada palabra, pero el recorrido que describe los ubica:</p>
 
@@ -388,11 +423,20 @@
             <li><strong>Finalizada.</strong> La oficina fiscalizó: el sistema habilita el sorteo de la causa y «Ver escrito firmado» muestra el documento fiscalizado.</li>
         </ul>
 
-        <p>¿Y si en tu pantalla aparece una leyenda distinta de esas tres? Los instructivos públicos que citamos en esta guía no la definen, y preferimos no adivinar su alcance. La consulta va a Ingresos Judiciales: línea gratuita 0800 11 8272 o oac@pj.gov.py, los canales que publica el <a href="https://www.pj.gov.py/contenido/467-tasas-judiciales/467" target="_blank" rel="noopener" class="text-gold underline">Poder Judicial</a>.</p>
+        <p>¿Y si en tu pantalla aparece otra leyenda, como <strong>«Fiscalizado, pendiente de listado»</strong> o <strong>«Liquidado, pendiente de fiscalización»</strong>? Las buscamos en los instructivos de fiscalización electrónica de la DGTIC, en la ayuda del Portal de Ingresos Judiciales y en la <a href="https://www.pj.gov.py/contenido/3340-gestion-de-fiscalizacion-electronica-liquidacion-de-catastro-rubrica-de-libros/3376" target="_blank" rel="noopener" class="text-gold underline">Guía de Liquidación de Tasas</a> del Poder Judicial, y en esos documentos no encontramos una definición de ninguna de las dos; preferimos no adivinar su alcance. La consulta va a Ingresos Judiciales: línea gratuita 0800 11 8272 o oac@pj.gov.py, los canales que publica el <a href="https://www.pj.gov.py/contenido/467-tasas-judiciales/467" target="_blank" rel="noopener" class="text-gold underline">Poder Judicial</a>.</p>
 
-        <blockquote>
-            Ojo con el otro trámite que se llama igual. Cuando lo que tenés es una sentencia definitiva o un auto interlocutorio para inscribir en un registro, la fiscalización no va por el Portal de Gestión de las Partes sino por la Plataforma de Gestión de Fiscalización Registral, con el formulario de declaración jurada FFER2-DJ: según su <a href="https://www.pj.gov.py/descargas/ID2-468_instructivo_formulario_declaracin_jurada_ffer2_dj.pdf" target="_blank" rel="noopener" class="text-gold underline">instructivo</a> (plan piloto), se sube en un solo PDF el formulario, la liquidación principal y la resolución.
-        </blockquote>
+        <p>El estado de una liquidación que sí encontramos definido por escrito es «Pendiente», y en otro trámite: el <a href="https://www.pj.gov.py/descargas/ID1-465_instructivo_de_liquidaciones_para_pago_de_catastro_.pdf" target="_blank" rel="noopener" class="text-gold underline">instructivo de liquidaciones de Catastro</a> de la DGTIC dice que, en la pantalla de resumen, ese estado <em>"indica que la liquidación aún no ha sido confirmada ni abonada"</em>. No lo confundas con el «pendiente» de la fiscalización de un juicio, que es el de la lista de arriba.</p>
+
+        <h2 id="fiscalizacion-registral" class="text-3xl serif font-bold gradient-text-gold mt-12 mb-6">Fiscalización electrónica registral: el otro trámite que se llama igual</h2>
+
+        <p>Cuando lo que tenés no es una demanda para sortear sino un documento para inscribir en un registro, la fiscalización no va por el Portal de Gestión de las Partes. Según la <a href="https://www.pj.gov.py/contenido/3340-gestion-de-fiscalizacion-electronica-liquidacion-de-catastro-rubrica-de-libros/3340" target="_blank" rel="noopener" class="text-gold underline">página del Poder Judicial</a>, en el marco de la Ley 7424/2025 <em>"se dio inicio al proceso de Gestión de Fiscalización Electrónica de Documentos previa a la presentación a la Mesa de Entrada del Registro Inmobiliario"</em>; el mismo proceso se aplicó después al Registro No Inmobiliario y, desde el 2 de enero de 2026, al Registro de Marcas y Señales y al Registro del Automotor en la capital. Para las sedes del Registro del Automotor en el interior, la misma página dice que se inicia con la fiscalización física previa a la entrada y que se pasará a la electrónica en forma progresiva.</p>
+
+        <ul>
+            <li><strong>Dónde se pide.</strong> En la Plataforma de Gestión de Fiscalización Registral, como la llama el instructivo. Esa página del Poder Judicial trae el «Enlace a plataforma de Fiscalización»: <a href="https://apps.csj.gov.py/solicitud-fiscalizacion" target="_blank" rel="noopener" class="text-gold underline">apps.csj.gov.py/solicitud-fiscalizacion</a>.</li>
+            <li><strong>Con qué formulario.</strong> Una declaración jurada: el FFER1-DN para documentos notariales y el FFER2-DJ para documentos judiciales (una sentencia definitiva o un auto interlocutorio). Los dos están, con sus instructivos, en <a href="https://www.pj.gov.py/contenido/3340-gestion-de-fiscalizacion-electronica-liquidacion-de-catastro-rubrica-de-libros/3372" target="_blank" rel="noopener" class="text-gold underline">Formularios e Instructivos</a>.</li>
+            <li><strong>Qué se sube.</strong> Para un documento judicial, según el <a href="https://www.pj.gov.py/descargas/ID2-468_instructivo_formulario_declaracin_jurada_ffer2_dj.pdf" target="_blank" rel="noopener" class="text-gold underline">instructivo del FFER2-DJ</a> (plan piloto), un solo PDF con el formulario ya llenado, la liquidación principal y la resolución.</li>
+            <li><strong>Qué pasa después.</strong> El mismo instructivo dice que, una vez generada la solicitud, <em>"el expediente queda habilitado para su presentación en mesa de entrada"</em>, y que las fiscalizaciones <em>"podrán ser observadas y subsanadas electrónicamente mientras la solicitud de inscripción continúe su trámite"</em>.</li>
+        </ul>
 
         <h2 class="text-3xl serif font-bold gradient-text-gold mt-12 mb-6">Los errores que más tiempo hacen perder</h2>
 
@@ -481,6 +525,33 @@
                 </summary>
                 <div class="px-5 pb-5 text-cream-muted leading-relaxed">
                     Son los tres estados que el instructivo de la DGTIC nombra en la columna «Estado» del buscador de «Fiscalización electrónica» del Portal de Gestión de las Partes. Según el recorrido que describe ese instructivo: al hacer clic en «Finalizar», la causa se remite a la oficina de fiscalización para su verificación; si la oficina observa, hay que iniciar de nuevo el procedimiento subsanando lo observado y remitir otra vez todos los documentos; si fiscaliza, el sistema habilita el sorteo de la causa y «Ver escrito firmado» muestra el documento fiscalizado. Para otras leyendas que muestre el sistema, la consulta va a Ingresos Judiciales (línea gratuita 0800 11 8272).
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow">▼</span>
+                    <span>¿Qué significa «Fiscalizado, pendiente de listado» o «Liquidado, pendiente de fiscalización»?</span>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    Las buscamos en los instructivos de fiscalización electrónica de la DGTIC, en la ayuda del Portal de Ingresos Judiciales y en la Guía de Liquidación de Tasas del Poder Judicial, y en esos documentos no encontramos una definición de ninguna de las dos; preferimos no explicarlas por deducción. El instructivo de la DGTIC nombra tres estados para la fiscalización de un juicio: pendiente, observada y finalizada. Si el sistema te muestra otra leyenda, consultá a Ingresos Judiciales: línea gratuita 0800 11 8272 o oac@pj.gov.py.
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow">▼</span>
+                    <span>¿Qué es el número de liquidación y dónde lo encuentro?</span>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    Es el identificador de cada liquidación de tasas judiciales. Según la ayuda del Portal de Ingresos Judiciales (escrita para la versión anterior del sistema), figura en el PDF de la liquidación y se compone de un número y una letra. Es el dato que se carga en «Registrar liquidación» al pedir la fiscalización electrónica de un juicio y el primer campo de los formularios de fiscalización registral. También lo pide el informe de antecedentes judiciales en línea: el artículo 2 de la Acordada 1092/2016 dispone que, para procesar el informe, hay que introducir el número de la liquidación, y la página del Poder Judicial sobre antecedentes indica que para ese trámite son 8 números y una letra al final, y que debe ser el del comprobante de pago.
+                </div>
+            </details>
+            <details class="card-premium rounded-xl overflow-hidden">
+                <summary class="px-5 py-4 font-semibold text-cream-soft hover:text-gold flex items-start gap-3">
+                    <span class="text-gold arrow">▼</span>
+                    <span>¿Qué es la fiscalización electrónica registral?</span>
+                </summary>
+                <div class="px-5 pb-5 text-cream-muted leading-relaxed">
+                    Es la fiscalización de tasas de los documentos que van a inscribirse en un registro, y es un trámite distinto de la fiscalización de un juicio. Según el Poder Judicial, en el marco de la Ley 7424/2025 se inició la Gestión de Fiscalización Electrónica de documentos previa a su presentación en la Mesa de Entrada del Registro Inmobiliario, que después se aplicó al Registro No Inmobiliario y, desde el 2 de enero de 2026, al Registro de Marcas y Señales y al Registro del Automotor en la capital. Se pide en la Plataforma de Gestión de Fiscalización Registral con un formulario de declaración jurada: el FFER1-DN para documentos notariales y el FFER2-DJ para documentos judiciales. La fiscalización de un juicio, en cambio, se pide en el Portal de Gestión de las Partes.
                 </div>
             </details>
             <details class="card-premium rounded-xl overflow-hidden">
